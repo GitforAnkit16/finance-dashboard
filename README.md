@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 💰 Finance Dashboard
 
-## Getting Started
+A clean, interactive, and responsive finance dashboard built to help users track, analyze, and understand their financial activity.
 
-First, run the development server:
+🔗 **Live Demo:**
+[https://finance-dashboard-deploy-dit3dzjl9-ankit-pandas-projects.vercel.app/](https://finance-dashboard-deploy-dit3dzjl9-ankit-pandas-projects.vercel.app/)
+
+---
+
+## 🧠 Overview
+
+This project simulates a real-world finance dashboard where users can:
+- Monitor their financial summary
+- Manage transactions
+- Analyze spending patterns
+- Gain actionable insights
+
+The focus is on frontend architecture, clean UI/UX, and dynamic data handling without relying on a backend.
+
+---
+
+## ✨ Features
+
+### 📊 Dashboard
+- Summary cards (Total Balance, Income, Expenses, Savings Rate)
+- Dynamic balance trend chart
+- Spending breakdown (category-wise)
+- Recent transactions preview
+
+### 💳 Transactions
+- View all transactions in a structured table
+- Search across description, merchant, and category
+- Filter by:
+  - Category
+  - Type (Income/Expense)
+  - Status
+  - Date range
+- Sorting (date, amount, alphabetical)
+- Add / Edit / Delete transactions (Admin only)
+- Export transactions as CSV
+
+### 🔐 Role-Based UI
+- **Admin**: Full access (CRUD operations)
+- **Viewer**: Read-only access
+
+### 📈 Insights
+- Spending breakdown (horizontal bar chart)
+- Monthly income vs expenses comparison
+- Top merchants analysis
+- Budget tracking with progress indicators
+
+---
+
+## 💾 Data Persistence
+- Uses `localStorage`
+- Data persists across page reloads
+
+---
+
+## 🎨 UI / UX Highlights
+- Clean and modern glass-morphism inspired design
+- Fully responsive (mobile + desktop)
+- Smooth animations and transitions
+- Consistent spacing and typography
+- No misleading or non-functional UI elements
+
+---
+
+## 🛠️ Tech Stack
+- Next.js (App Router)
+- React
+- Tailwind CSS
+- Recharts
+- Context API + useReducer
+
+---
+
+## ⚙️ State Management
+
+The app uses a centralized state with:
+- React Context + `useReducer`
+- Transactions, filters, and roles managed globally
+- All charts and summaries are derived from state (no static data)
+
+---
+
+## 🧩 Key Design Decisions
+- Focused on frontend-only implementation as per requirements
+- Avoided backend to prioritize UI/UX and state architecture
+- Replaced static mock data with derived dynamic calculations
+- Removed deprecated APIs (e.g., Recharts Cell, activeShape)
+- Ensured no dead or misleading UI elements
+
+---
+
+## 🚀 Getting Started
 
 ```bash
+# Clone the repository
+git clone https://github.com/GitforAnkit16/finance-dashboard.git
+
+# Navigate to project
+cd finance-dashboard
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 🧪 Future Improvements
+- Backend integration (API + database)
+- Authentication system
+- Advanced analytics (trend forecasting)
+- Custom date picker UI
+- Multi-user support
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🙌 Final Note
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project emphasizes clarity, usability, and real-world frontend practices over unnecessary complexity.
